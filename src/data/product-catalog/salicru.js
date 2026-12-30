@@ -18,7 +18,7 @@ export const salicruProducts = [
     category: "",
     image: salicru,
     description:
-      "Solusi UPS tiga fasa berteknologi on-line double-conversion dengan rentang kapasitas 7.5–200 kVA.",
+      "Three-phase UPS solutions featuring on-line double-conversion technology, with a capacity range of 7.5–200 kVA.",
     specifications: {
       "Type": "Online Double Conversion (VFI) with DSP control",
       "Input Power Factor Factor": "1",
@@ -149,7 +149,7 @@ export const salicruProducts = [
     category: "",
     image: slcxtra,
     description:
-      "UPS tiga fasa berteknologi double-conversion dengan kontrol DSP untuk perlindungan daya pada aplikasi kritis, tersedia dalam kapasitas 100 hingga 800 kVA.",
+      "Three-phase UPS solutions featuring on-line double-conversion technology, with a capacity range of 100–800 kVA.",
     specifications: {
       "Technology": "On-line double conversion with DSP control",
       "Input Power Factor": ">0.99",
